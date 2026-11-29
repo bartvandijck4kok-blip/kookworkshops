@@ -151,5 +151,14 @@
         "personen":  4,
         "pagina":  "sholeh-zard.html",
         "gepubliceerd":  true
+    },
+    {
+        "id":  1183,
+        "titel":  "Groentegratin met zalm en kruidenkaas",
+        "categorie":  "Hoofdgerecht",
+        "land":  "nvt",
+        "personen":  4,
+        "pagina":  "groentegratin-met-zalm-en-kruidenkaas.html",
+        "gepubliceerd":  true
     }
 ]
