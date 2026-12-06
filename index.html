@@ -478,7 +478,8 @@ async function laadRecepten() {
             typeof r.titel === "string" &&
             typeof r.categorie === "string" &&
             typeof r.land === "string" &&
-            typeof r.pagina === "string"
+            typeof r.pagina === "string" &&
+            /^[a-z0-9-]+\.html$/i.test(r.pagina)
         );
 
     } catch (fout) {
